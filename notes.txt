@@ -1,0 +1,18 @@
+https://github.com/astral-sh/uv
+
+uv init
+uv python install 3.13.2
+uv venv
+.venv\Scripts\activate
+
+
+uv add -r .\requirements.txt
+
+uv add ipykernel
+
+
+Detect kernel
+
+select Python environment
+
+RAGUdemy
